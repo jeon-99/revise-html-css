@@ -1,6 +1,7 @@
 article{
     background-color: lightcoral;
     border: 2px solid black;
+    box-shadow: 5px 10px 5px black;
     margin-top: 20px;
     border-radius: 10px;
     height: 15j0px;
