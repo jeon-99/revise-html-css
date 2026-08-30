@@ -10,3 +10,18 @@ p{
     font-size: 20px;
     color: white;
 }
+#header{
+    background-color: rgb(8, 151, 199);
+    height:1200px;
+    background-image: url('jeon.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+#header h1{
+    text-align: center;
+    color: white;
+    font-size: 50px;
+    padding-top: 50px;
+}
